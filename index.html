@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi - profil, keterampilan, proyek, pengalaman, dan kontak.">
+  <meta name="color-scheme" content="light dark">
+  <title>Porto Irfan Maulana</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <main id="main-content">
+    <div class="hero-scene">
+      <header class="site-header">
+        <nav class="navbar container" aria-label="Navigasi utama">
+          <a class="brand" href="#beranda" aria-label="Kembali ke bagian beranda">
+            <span>M. Irfan Maulana</span>
+          </a>
+
+          <div class="nav-actions">
+            <ul class="nav-links">
+              <li><a href="#tentang">Tentang</a></li>
+              <li><a href="#skill">Skill</a></li>
+              <li><a href="#projek">Projek</a></li>
+              <li><a href="#pengalaman">Pengalaman</a></li>
+              <li><a href="#kontak">Kontak</a></li>
+            </ul>
+
+            <button class="theme-toggle" type="button" aria-label="Aktifkan mode gelap" aria-pressed="false">
+              <span class="theme-icon" aria-hidden="true">☀️</span>
+              <span class="theme-label">Light Mode</span>
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      <section class="hero" id="beranda" aria-labelledby="hero-title">
+        <div class="hero-inner container">
+          <div class="hero-content">
+            <p class="eyebrow">Halo, kenalin</p>
+            <h1 id="hero-title">M. Irfan Maulana</h1>
+            <p class="hero-role">Mahasiswa Teknik Informatika &amp; Web Enthusiast</p>
+            <p class="hero-description">
+              Seorang mahasiswa Teknik Informatika UNSRI yang antusias mendalami web development.
+              Walau masih pemula, rasa ingin tahu yang tinggi membuat saya selalu bersemangat. Bagi saya, belajar adalah
+              cara terbaik untuk mengeksplorasi diri dan menemukan hal-hal baru.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button--primary" href="#projek">Lihat Projek</a>
+              <a class="button button--secondary" href="#kontak">Hubungi Saya</a>
+            </div>
+
+            <ul class="hero-meta" aria-label="Informasi singkat">
+              <li>Palembang</li>
+              <li>Universitas Sriwijaya</li>
+            </ul>
+          </div>
+
+          <figure class="hero-profile">
+            <img src="Assets/foto irfan.jpeg" alt="Foto profi irfan" width="800" height="800">
+            <figcaption>Halo, ini Irfan</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    </div>
+    </section>
+
+    <section class="section container" id="tentang" aria-labelledby="tentang-title">
+      <div class="section-heading">
+        <p class="eyebrow">Tentang Saya</p>
+        <h2 id="tentang-title">Sedikit cerita tentang saya</h2>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <p>
+            Halo, Saya Irfan, Mahasiswa TI UNSRI. Saya sangat tertarik dalam bidang pengembangan web mulai dari desain
+            hingga backend.
+            Menurut saya website adalah cara efektif untuk memberikan informasi dan membantu sekitar dengan akses
+            digital yang mudah.
+            Walau masih pemula, saya bertekad untuk terus mengasah dan mengembangkan pengetahuan dan pengalaman tentang
+            pengembangan web.
+          </p>
+          <p>
+            Saya telah mempelajari html, css, dan dasar vanilla js. Saya saat ini sedang memperdalam framework bootsrap
+            dan react. Saya juga terlibat aktif dalam tim,
+            seperti ikut berkontribusi membuat website pencarian rute ambulans, website crud sederhana, dan lainnya.
+          </p>
+        </div>
+
+        <aside class="highlight-card" aria-label="Fokus saat ini">
+          <p class="highlight-card__label">Fokus saat ini</p>
+          <p>Pengembangan web, pengalaman pengguna, dan proyek kolaboratif.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="skill" aria-labelledby="skill-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Kemampuan</p>
+          <h2 id="skill-title">Skill &amp; teknologi</h2>
+          <p>Teknologi dan alat yang biasa saya gunakan dalam membangun proyek</p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>Front-End</h3>
+            <ul class="tag-list">
+              <li>HTML5 Semantik</li>
+              <li>CSS Native</li>
+              <li>Vanilla JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Tools</h3>
+            <ul class="tag-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Soft Skills</h3>
+            <ul class="tag-list">
+              <li>Problem Solving</li>
+              <li>Komunikasi</li>
+              <li>Kerja Tim</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projek" aria-labelledby="projek-title">
+      <div class="section-heading">
+        <p class="eyebrow">Portofolio</p>
+        <h2 id="projek-title">Projek pilihan</h2>
+        <p>Setiap projek menjelaskan masalah, solusi, teknologi, dan pembelajaran yang diperoleh.</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card">
+          <figure class="project-media">
+            <img src="Assets/AmbuRoute.png" Screenshot Projek Pertama" width="1600" height="900" loading="lazy">
+          </figure>
+
+          <div class="project-content">
+            <p class="project-number">Projek 01</p>
+            <h3>Amburoute</h3>
+            <p>
+              Aplikasi web pemetaan dan optimasi rute untuk membantu petugas ambulans serta masyarakat di Palembang
+              menuju rumah sakit terdekat berdasarkan estimasi waktu tempuh jalan raya
+
+            </p>
+
+            <dl class="project-details">
+              <div>
+                <dt>Peran</dt>
+                <dd>Full-Stack Developer</dd>
+              </div>
+              <div>
+                <dt>Teknologi</dt>
+                <dd>HTML, CSS, JavaScript, Leaflet.js, OSRM API, Nominatim API, Python (Flask)</dd>
+              </div>
+              <div>
+                <dt>Pembelajaran</dt>
+                <dd>Mengintegrasikan API routing OSRM dengan logika fallback rumus Haversine serta validasi
+                  batas wilayah geografis langsung di sisi klien (JavaScript), sekaligus merancang panduan interaktif 3
+                  langkah agar peta mudah digunakan pengguna baru.</dd>
+              </div>
+            </dl>
+
+            <div class="project-actions">
+              <a class="text-link" href="https://mirfanm2019.github.io/amburoute-palembang/"
+                aria-label="Buka demo Nama Projek Pertama" target="_blank">Lihat Demo <span
+                  aria-hidden="true">→</span></a>
+              <a class="text-link" href="#" aria-label="https://github.com/mirfanm2019/amburoute-palembang"
+                target="_blank">Source Code <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <figure class="project-media">
+            <img src="Assets/web absensi.png" alt="Screenshot Projek Kedua" width="1600" height="900" loading="lazy">
+          </figure>
+
+          <div class="project-content">
+            <p class="project-number">Projek 02</p>
+            <h3>Absensi Siswa (CRUD)</h3>
+            <p>
+              Aplikasi web sederhana untuk mencatat, menampilkan, memperbarui, dan menghapus data kehadiran
+              siswa secara langsung di browser tanpa memerlukan server database eksternal
+            </p>
+
+            <dl class="project-details">
+              <div>
+                <dt>Peran</dt>
+                <dd>Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Teknologi</dt>
+                <dd>HTML, CSS, JavaScript, Local Storage</dd>
+              </div>
+              <div>
+                <dt>Pembelajaran</dt>
+                <dd>Memahami konsep dasar manipulasi DOM, pengelolaan state data pada sisi klien, serta penyimpanan
+                  data
+                  persisten menggunakan localStorage agar catatan absensi tetap tersimpan meskipun halaman di-refresh.
+                </dd>
+              </div>
+            </dl>
+
+            <div class="project-actions">
+              <a class="text-link" href="https://mirfanm2019.github.io/projek-absensi-siswa/public/"
+                aria-label="Buka demo Nama Projek Kedua">Lihat Demo <span aria-hidden="true">→</span></a>
+              <a class="text-link" href="https://github.com/mirfanm2019/projek-absensi-siswa"
+                aria-label="Buka source code Nama Projek Kedua">Source Code <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="experience-contact">
+      <div class="experience-bg" aria-hidden="true"></div>
+      <section class="section" id="pengalaman" aria-labelledby="pengalaman-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Jejak Aktivitas</p>
+            <h2 id="pengalaman-title">Pengalaman &amp; prestasi</h2>
+            <p>Pengalaman organisasi, kepanitiaan, pelatihan, dan pencapaian yang membuatku bertumbuh.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <p class="timeline-date">2026 </p>
+              <div>
+                <h3>Himpunan Mahasiswa Informatika (HMIF)</h3>
+                <p class="timeline-role">Staf Administrasi dan Mentor Pemrograman Java</p>
+                <p>Berkontribusi dalam tata kelola organisasi, kepanitiaan webinar, serta menjadi mentor pemrograman
+                  Java bagi mahasiswa baru.</p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <p class="timeline-date">2026</p>
+              <div>
+                <h3>Nusantara Creative Competition 3 (NCC 3)</h3>
+                <p class="timeline-role">Juara 3, Best Presentation & Kategori Teknologi (CBx Serie)</p>
+                <p>Terlibat mengembangkan dan mempresentasikan inovasi wadah portabel pendingin dan pemanas ganda.</p>
+                <button class="certificate-button" type="button"
+                  data-certificate-images="Assets/Juara 3 NCC.png|Assets/Sertifikat Best Presentation.png">
+                  Lihat Sertifikat
+
+                </button>
+
+
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <p class="timeline-date">2024</p>
+              <div>
+                <h3>Astra Honda Motor Best Student (AHMBS)</h3>
+                <p class="timeline-role">Finalis Perwakilan Sumatera Selatan Tingkat Nasional</p>
+                <p>Mewakili Sumatera Selatan di tingkat nasional dengan inovasi awal coolbox portabel berbasis Peltier
+                </p>
+                <button class="certificate-button" type="button" data-certificate-images="Assets/AHMBS Nasional.jpeg">
+                  Lihat Sertifikat
+                </button>
+
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="kontak" aria-labelledby="kontak-title">
+        <div class="container">
+          <div class="contact-card">
+            <div>
+              <p class="eyebrow">Kontak</p>
+              <h2 id="kontak-title">Mari bekerja sama</h2>
+              <p>
+                Punya ide projek, kesempatan kolaborasi, atau ingin sekadar menyapa?
+                Jangan ragu untuk menghubungi saya.
+              </p>
+            </div>
+
+            <div class="contact-links">
+              <a class="button button--primary" href="mailto:mirfanm2019@gmail.com" rel="noopener noreferrer" target="_blank">Kirim Email</a>
+              <a class="text-link" href="https://github.com/mirfanm2019" aria-label="Profil GitHub Nama Anda"  rel="noopener noreferrer" target="_blank">GitHub <span
+                  aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <dialog class="certificate-modal" id="certificate-modal" aria-labelledby="certificate-modal-title">
+        <div class="certificate-modal-header">
+          <h2 id="certificate-modal-title">Sertifikat</h2>
+          <button class="certificate-modal-close" type="button" aria-label="Tutup pop-up">
+            &times;
+
+          </button>
+
+        </div>
+        <div class="certificate-modal-grid" id="certificate-modal-grid"></div>
+
+      </dialog>
+
+      <footer class="site-footer">
+        <div class="container footer-content">
+          <p>&copy; <span id="current-year">2026</span> Irfan Maulana. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+          <a href="#beranda">Kembali ke atas ↑</a>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+
+</html>
