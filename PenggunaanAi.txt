@@ -1,4 +1,4 @@
 Pengembangan website portofolio ini dilakukan dengan bantuan GitHub Copilot Agent di Visual Studio Code 
-sebagai asisten pemrograman (pair programmer) untuk mempercepat penulisan sintaks HTML, CSS, JavaScript, serta iterasi desain UI/UX.
+sebagai asisten pemrograman untuk mempercepat penulisan sintaks HTML, CSS, JavaScript, serta iterasi desain UI/UX.
 
 Seluruh riwayat penggunaan dan bukti screenshot fullscreen proses pengerjaan bersama Agent dari awal hingga akhir tersimpan secara berurutan di dalam folder ScreenshotPenggunaanAgents.

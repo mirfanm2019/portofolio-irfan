@@ -8,7 +8,7 @@ Halo! Ini adalah website portofolio pribadi saya yang dibuat menggunakan HTML, C
 
 ## Fitur yang Ada
 - Tema Light Mode & Dark Mode
-- Desain responsif (nyaman dibuka di laptop maupun HP)
+- Desain responsif 
 - Tampilan proyek beserta link demo dan source code
 - Pop-up (modal) untuk melihat foto sertifikat lomba secara langsung
 - Bagian kontak langsung ke email dan GitHub
